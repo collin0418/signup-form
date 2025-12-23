@@ -1,0 +1,150 @@
+@font-face {
+  font-family: "Norse";
+  src: url(Norsebold.otf) format("opentype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+.page {
+  display: flex;
+  height: 100vh;
+}
+
+.left-panel {
+  width: 40%;
+  background-image: url(bg-img.avif);
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.logo {
+  position: absolute;
+  top: 20%;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background-color: rgba(0, 0, 0, 0.45);
+  padding: 20px 0;
+}
+
+.logo img {
+  height: 80px;
+}
+
+.logo h1 {
+  font-family: "Norse", sans-serif;
+  font-size: 5rem;
+  color: white;
+  letter-spacing: 4px;
+}
+
+.photo_credit {
+  position: absolute;
+  bottom: 10px;
+  color: white;
+  width: 100%;
+  text-align: center;
+  font-size: 0.75rem;
+}
+
+.right-panel {
+  width: 60%;
+  display: flex;
+  flex-direction: column;
+  background-color: #f9fafb;
+}
+
+.intro {
+  padding: 180px 100px 50px 60px;
+  font-size: 1.1rem;
+  font-weight: bold;
+}
+
+.intro p {
+  max-width: 600px;
+  margin-bottom: 20px;
+}
+
+.form-area {
+  background-color: white;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  padding: 30px 60px;
+  margin-bottom: 50px;
+}
+
+.form-area h2 {
+  margin-bottom: 20px;
+}
+
+.fields {
+  width: 70%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px 40px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.field label {
+  font-weight: 600;
+  letter-spacing: 1px;
+  color: #444;
+}
+
+.field input {
+  max-width: 300px;
+  height: 36px;
+  border: 1px solid #e5e7eb;
+  padding: 6px 10px;
+  background-color: #f3f4f6;
+  border-radius: 7px;
+}
+
+.field input:focus {
+  border-color: #2563eb;
+  outline: none;
+}
+
+#password:invalid {
+  border-color: red;
+  outline: none;
+}
+
+.action {
+  padding-left: 50px;
+}
+
+.action button {
+  background-color: #596d48;
+  font-size: 1rem;
+  font-weight: bold;
+  padding: 15px 45px;
+  border-radius: 10px;
+  color: white;
+  border: none;
+  box-shadow: 0 5px 10px rgba(0, 0, 0, 0.25);
+  margin-bottom: 30px;
+}
+
+.action button:hover {
+  cursor: pointer;
+}
+
+.action a {
+  color: #596d48;
+  font-weight: bold;
+  text-decoration: none;
+}
